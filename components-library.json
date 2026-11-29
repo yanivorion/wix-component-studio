@@ -9,7 +9,8 @@
   "type": "Accordion.FAQAdvanced",
   "props": 23,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "cards-accordionstack",
@@ -21,7 +22,8 @@
   "type": "Cards.AccordionStack",
   "props": 26,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "content-accordion",
@@ -33,7 +35,8 @@
   "type": "Content.Accordion",
   "props": 20,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "content-faqaccordion",
@@ -45,7 +48,8 @@
   "type": "Content.FAQAccordion",
   "props": 14,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "content-glassaccordion",
@@ -57,7 +61,8 @@
   "type": "Content.GlassAccordion",
   "props": 20,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-faqaccordion",
@@ -69,7 +74,8 @@
   "type": "Interactive.FAQAccordion",
   "props": 16,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-accordion",
@@ -81,7 +87,8 @@
   "type": "Layout.Accordion",
   "props": 19,
   "thumbnail": null,
-  "file": "library/accordions-faq.json"
+  "file": "library/accordions-faq.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "background-waveanimation",
@@ -93,7 +100,8 @@
   "type": "Background.WaveAnimation",
   "props": 10,
   "thumbnail": null,
-  "file": "library/backgrounds-cursors-buttons.json"
+  "file": "library/backgrounds-cursors-buttons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "buttons-liquidbuttoncollection",
@@ -105,7 +113,8 @@
   "type": "Buttons.LiquidButtonCollection",
   "props": 6,
   "thumbnail": null,
-  "file": "library/backgrounds-cursors-buttons.json"
+  "file": "library/backgrounds-cursors-buttons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "grid-magnetic",
@@ -117,7 +126,8 @@
   "type": "Grid.Magnetic",
   "props": 7,
   "thumbnail": null,
-  "file": "library/backgrounds-cursors-buttons.json"
+  "file": "library/backgrounds-cursors-buttons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-buttonadvanced",
@@ -129,7 +139,8 @@
   "type": "Interactive.ButtonAdvanced",
   "props": 20,
   "thumbnail": null,
-  "file": "library/backgrounds-cursors-buttons.json"
+  "file": "library/backgrounds-cursors-buttons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-magneticbutton",
@@ -141,7 +152,8 @@
   "type": "Interactive.MagneticButton",
   "props": 14,
   "thumbnail": null,
-  "file": "library/backgrounds-cursors-buttons.json"
+  "file": "library/backgrounds-cursors-buttons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-magneticdistortion",
@@ -225,7 +237,8 @@
   "type": "Cards.CascadingTimeline",
   "props": 21,
   "thumbnail": null,
-  "file": "library/cards-tiles.json"
+  "file": "library/cards-tiles.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "cards-floatingisland",
@@ -249,7 +262,8 @@
   "type": "Cards.OrbitalValues",
   "props": 25,
   "thumbnail": null,
-  "file": "library/cards-tiles.json"
+  "file": "library/cards-tiles.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "cards-perspectivetilt",
@@ -261,7 +275,8 @@
   "type": "Cards.PerspectiveTilt",
   "props": 23,
   "thumbnail": null,
-  "file": "library/cards-tiles.json"
+  "file": "library/cards-tiles.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "cards-splitreveal",
@@ -273,7 +288,8 @@
   "type": "Cards.SplitReveal",
   "props": 23,
   "thumbnail": null,
-  "file": "library/cards-tiles.json"
+  "file": "library/cards-tiles.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "cards-staggeredelevation",
@@ -285,7 +301,8 @@
   "type": "Cards.StaggeredElevation",
   "props": 28,
   "thumbnail": null,
-  "file": "library/cards-tiles.json"
+  "file": "library/cards-tiles.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "commerce-productcard",
@@ -393,7 +410,8 @@
   "type": "Interactive.SpringCards",
   "props": 20,
   "thumbnail": null,
-  "file": "library/cards-tiles.json"
+  "file": "library/cards-tiles.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-tiltcard",
@@ -561,7 +579,8 @@
   "type": "Dashboard.MorphingProgressDashboard",
   "props": 13,
   "thumbnail": null,
-  "file": "library/data-charts-dashboards.json"
+  "file": "library/data-charts-dashboards.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "data-analyticsdashboard",
@@ -585,7 +604,8 @@
   "type": "Data.AnimatedStatistics",
   "props": 24,
   "thumbnail": null,
-  "file": "library/data-charts-dashboards.json"
+  "file": "library/data-charts-dashboards.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "data-circularprogress",
@@ -621,7 +641,8 @@
   "type": "Data.SkillWheel",
   "props": 12,
   "thumbnail": null,
-  "file": "library/data-charts-dashboards.json"
+  "file": "library/data-charts-dashboards.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "data-statscounter",
@@ -669,7 +690,8 @@
   "type": "Interactive.CountUpStats",
   "props": 11,
   "thumbnail": null,
-  "file": "library/data-charts-dashboards.json"
+  "file": "library/data-charts-dashboards.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-progressring",
@@ -681,7 +703,8 @@
   "type": "Interactive.ProgressRing",
   "props": 14,
   "thumbnail": null,
-  "file": "library/data-charts-dashboards.json"
+  "file": "library/data-charts-dashboards.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "page-aboutasymmetric",
@@ -777,7 +800,8 @@
   "type": "Table.FeatureComparison",
   "props": 8,
   "thumbnail": null,
-  "file": "library/data-charts-dashboards.json"
+  "file": "library/data-charts-dashboards.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "table-interactivedatatable",
@@ -801,7 +825,8 @@
   "type": "DesignSystem.BrandedElementsAccordion",
   "props": 10,
   "thumbnail": null,
-  "file": "library/design-system-branded-elements.json"
+  "file": "library/design-system-branded-elements.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "designsystem-brandedelementsbento",
@@ -813,7 +838,8 @@
   "type": "DesignSystem.BrandedElementsBento",
   "props": 13,
   "thumbnail": null,
-  "file": "library/design-system-branded-elements.json"
+  "file": "library/design-system-branded-elements.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "designsystem-brandedelementscard",
@@ -825,7 +851,8 @@
   "type": "DesignSystem.BrandedElementsCard",
   "props": 10,
   "thumbnail": null,
-  "file": "library/design-system-branded-elements.json"
+  "file": "library/design-system-branded-elements.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "designsystem-brandedelementscarousel",
@@ -837,7 +864,8 @@
   "type": "DesignSystem.BrandedElementsCarousel",
   "props": 13,
   "thumbnail": null,
-  "file": "library/design-system-branded-elements.json"
+  "file": "library/design-system-branded-elements.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "designsystem-brandedelementschecklist",
@@ -849,7 +877,8 @@
   "type": "DesignSystem.BrandedElementsChecklist",
   "props": 10,
   "thumbnail": null,
-  "file": "library/design-system-branded-elements.json"
+  "file": "library/design-system-branded-elements.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "designsystem-brandedelementscolorpalette",
@@ -1161,7 +1190,8 @@
   "type": "Interactive.ColorPaletteGenerator",
   "props": 9,
   "thumbnail": null,
-  "file": "library/design-system-branded-elements.json"
+  "file": "library/design-system-branded-elements.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "canvas-collaborativewhiteboard",
@@ -1173,7 +1203,8 @@
   "type": "Canvas.CollaborativeWhiteboard",
   "props": 20,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-classdiagram",
@@ -1185,7 +1216,8 @@
   "type": "Diagrams.ClassDiagram",
   "props": 12,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-componentdiagram",
@@ -1197,7 +1229,8 @@
   "type": "Diagrams.ComponentDiagram",
   "props": 10,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-connectorlines",
@@ -1209,7 +1242,8 @@
   "type": "Diagrams.ConnectorLines",
   "props": 10,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-dataflowdiagram",
@@ -1221,7 +1255,8 @@
   "type": "Diagrams.DataFlowDiagram",
   "props": 11,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-decisiontreenode",
@@ -1233,7 +1268,8 @@
   "type": "Diagrams.DecisionTreeNode",
   "props": 19,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-dependencygraph",
@@ -1245,7 +1281,8 @@
   "type": "Diagrams.DependencyGraph",
   "props": 11,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-erdiagram",
@@ -1257,7 +1294,8 @@
   "type": "Diagrams.ERDiagram",
   "props": 11,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-ganttchart",
@@ -1269,7 +1307,8 @@
   "type": "Diagrams.GanttChart",
   "props": 10,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-hierarchytree",
@@ -1281,7 +1320,8 @@
   "type": "Diagrams.HierarchyTree",
   "props": 11,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-matrixdiagram",
@@ -1293,7 +1333,8 @@
   "type": "Diagrams.MatrixDiagram",
   "props": 12,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-mindmapnode",
@@ -1305,7 +1346,8 @@
   "type": "Diagrams.MindMapNode",
   "props": 14,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-networkgraph",
@@ -1317,7 +1359,8 @@
   "type": "Diagrams.NetworkGraph",
   "props": 8,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-organizationalchart",
@@ -1329,7 +1372,8 @@
   "type": "Diagrams.OrganizationalChart",
   "props": 20,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-processtimeline",
@@ -1341,7 +1385,8 @@
   "type": "Diagrams.ProcessTimeline",
   "props": 21,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-sankeydiagram",
@@ -1353,7 +1398,8 @@
   "type": "Diagrams.SankeyDiagram",
   "props": 10,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-sequencediagram",
@@ -1365,7 +1411,8 @@
   "type": "Diagrams.SequenceDiagram",
   "props": 11,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-statemachine",
@@ -1377,7 +1424,8 @@
   "type": "Diagrams.StateMachine",
   "props": 12,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-swimlanediagram",
@@ -1389,7 +1437,8 @@
   "type": "Diagrams.SwimlaneDiagram",
   "props": 19,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-usecasediagram",
@@ -1401,7 +1450,8 @@
   "type": "Diagrams.UseCaseDiagram",
   "props": 12,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "diagrams-venndiagram",
@@ -1413,7 +1463,8 @@
   "type": "Diagrams.VennDiagram",
   "props": 9,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "specialty-kanbanboard",
@@ -1425,7 +1476,8 @@
   "type": "Specialty.KanbanBoard",
   "props": 7,
   "thumbnail": null,
-  "file": "library/diagrams-flow.json"
+  "file": "library/diagrams-flow.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "commerce-pricingtable",
@@ -1437,7 +1489,8 @@
   "type": "Commerce.PricingTable",
   "props": 22,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "ecommerce-product360",
@@ -1449,7 +1502,8 @@
   "type": "Ecommerce.Product360",
   "props": 5,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "ecommerce-categorycardspro",
@@ -1461,7 +1515,8 @@
   "type": "Ecommerce.CategoryCardsPro",
   "props": 68,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "grid-filterableproducts",
@@ -1473,7 +1528,8 @@
   "type": "Grid.FilterableProducts",
   "props": 14,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "product-classicsplit",
@@ -1485,7 +1541,8 @@
   "type": "Product.ClassicSplit",
   "props": 31,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "product-compactquickview",
@@ -1497,7 +1554,8 @@
   "type": "Product.CompactQuickView",
   "props": 15,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "product-tabbedcontent",
@@ -1509,7 +1567,8 @@
   "type": "Product.TabbedContent",
   "props": 28,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "shop-fashioncategorygrid",
@@ -1521,7 +1580,8 @@
   "type": "Shop.FashionCategoryGrid",
   "props": 24,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "shop-homegardenbrowser",
@@ -1533,7 +1593,8 @@
   "type": "Shop.HomeGardenBrowser",
   "props": 20,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "store-fashionproductgrid",
@@ -1545,7 +1606,8 @@
   "type": "Store.FashionProductGrid",
   "props": 24,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "store-modernproductpage",
@@ -1557,7 +1619,8 @@
   "type": "Store.ModernProductPage",
   "props": 22,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "ui-pricingtoggle",
@@ -1569,7 +1632,8 @@
   "type": "UI.PricingToggle",
   "props": 8,
   "thumbnail": null,
-  "file": "library/e-commerce-pricing.json"
+  "file": "library/e-commerce-pricing.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "editor-markdowneditor",
@@ -1581,7 +1645,8 @@
   "type": "Editor.MarkdownEditor",
   "props": 14,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "form-conversational",
@@ -1593,7 +1658,8 @@
   "type": "Form.Conversational",
   "props": 3,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "form-multistepform",
@@ -1605,7 +1671,8 @@
   "type": "Form.MultiStepForm",
   "props": 21,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "form-multistepwizard",
@@ -1617,7 +1684,8 @@
   "type": "Form.MultiStepWizard",
   "props": 25,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "forms-fileuploaddragdrop",
@@ -1629,7 +1697,8 @@
   "type": "Forms.FileUploadDragDrop",
   "props": 22,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "forms-multistepwizard",
@@ -1641,7 +1710,8 @@
   "type": "Forms.MultiStepWizard",
   "props": 11,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "forms-saasonboarding",
@@ -1653,7 +1723,8 @@
   "type": "Forms.SaaSOnboarding",
   "props": 8,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-calendardatepicker",
@@ -1665,7 +1736,8 @@
   "type": "Interactive.CalendarDatePicker",
   "props": 10,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-colorpickerwheel",
@@ -1677,7 +1749,8 @@
   "type": "Interactive.ColorPickerWheel",
   "props": 7,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-fileuploaddropzone",
@@ -1689,7 +1762,8 @@
   "type": "Interactive.FileUploadDropzone",
   "props": 12,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-markdowneditor",
@@ -1701,7 +1775,8 @@
   "type": "Interactive.MarkdownEditor",
   "props": 10,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-searchautocomplete",
@@ -1713,7 +1788,8 @@
   "type": "Interactive.SearchAutocomplete",
   "props": 11,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-starrating",
@@ -1725,7 +1801,8 @@
   "type": "Interactive.StarRating",
   "props": 11,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-taginput",
@@ -1737,7 +1814,8 @@
   "type": "Interactive.TagInput",
   "props": 11,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-timepicker",
@@ -1749,7 +1827,8 @@
   "type": "Interactive.TimePicker",
   "props": 10,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "media-profileavatarupload",
@@ -1761,7 +1840,8 @@
   "type": "Media.ProfileAvatarUpload",
   "props": 14,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "page-abouteditorial",
@@ -1773,7 +1853,8 @@
   "type": "Page.AboutEditorial",
   "props": 28,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "pages-abouteditorial",
@@ -1785,7 +1866,8 @@
   "type": "Pages.AboutEditorial",
   "props": 26,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "pages-abouteditorialelegance",
@@ -1797,7 +1879,8 @@
   "type": "Pages.AboutEditorialElegance",
   "props": 17,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "search-advancedsearchfilter",
@@ -1809,7 +1892,8 @@
   "type": "Search.AdvancedSearchFilter",
   "props": 24,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "specialty-musicplayerwaveform",
@@ -1821,7 +1905,8 @@
   "type": "Specialty.MusicPlayerWaveform",
   "props": 10,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "ui-card3dstack",
@@ -1833,7 +1918,8 @@
   "type": "UI.Card3DStack",
   "props": 7,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "ui-morphingsearch",
@@ -1845,7 +1931,8 @@
   "type": "UI.MorphingSearch",
   "props": 8,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "ui-formprogress",
@@ -1857,7 +1944,8 @@
   "type": "UI.FormProgress",
   "props": 9,
   "thumbnail": null,
-  "file": "library/forms-inputs.json"
+  "file": "library/forms-inputs.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "cards-horizontalscrollcarousel",
@@ -3033,7 +3121,8 @@
   "type": "Games.DiceRoller",
   "props": 17,
   "thumbnail": null,
-  "file": "library/games-fun.json"
+  "file": "library/games-fun.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "games-whackamole",
@@ -3045,7 +3134,8 @@
   "type": "Games.WhackAMole",
   "props": 16,
   "thumbnail": null,
-  "file": "library/games-fun.json"
+  "file": "library/games-fun.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "pages-aboutus-arcadegames",
@@ -3057,7 +3147,8 @@
   "type": "Pages.AboutUs_ArcadeGames",
   "props": 6,
   "thumbnail": null,
-  "file": "library/games-fun.json"
+  "file": "library/games-fun.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "pages-aboutus-arcadegames-v2",
@@ -3069,7 +3160,8 @@
   "type": "Pages.AboutUs_ArcadeGames_V2",
   "props": 6,
   "thumbnail": null,
-  "file": "library/games-fun.json"
+  "file": "library/games-fun.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "animation-canvasparticlesreplica",
@@ -3081,7 +3173,8 @@
   "type": "Animation.CanvasParticlesReplica",
   "props": 10,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "generative-perlinnoiseflowfield",
@@ -3093,7 +3186,8 @@
   "type": "Generative.PerlinNoiseFlowField",
   "props": 11,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "geometric-generativegridmorph",
@@ -3105,7 +3199,8 @@
   "type": "Geometric.GenerativeGridMorph",
   "props": 11,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-generativeparticleuniverse",
@@ -3117,7 +3212,8 @@
   "type": "Interactive.GenerativeParticleUniverse",
   "props": 25,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "mathematical-fourierepicyclesvisualizer",
@@ -3129,7 +3225,8 @@
   "type": "Mathematical.FourierEpicyclesVisualizer",
   "props": 11,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-bzreaction",
@@ -3141,7 +3238,8 @@
   "type": "Visualization.BZReaction",
   "props": 10,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-barneshutgalaxy",
@@ -3153,7 +3251,8 @@
   "type": "Visualization.BarnesHutGalaxy",
   "props": 12,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-cymatics",
@@ -3165,7 +3264,8 @@
   "type": "Visualization.Cymatics",
   "props": 10,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-differentialgrowth",
@@ -3177,7 +3277,8 @@
   "type": "Visualization.DifferentialGrowth",
   "props": 11,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-kelvinhelmholtz",
@@ -3189,7 +3290,8 @@
   "type": "Visualization.KelvinHelmholtz",
   "props": 13,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-lissajous3d",
@@ -3201,7 +3303,8 @@
   "type": "Visualization.Lissajous3D",
   "props": 13,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-magneticferrofluid",
@@ -3213,7 +3316,8 @@
   "type": "Visualization.MagneticFerrofluid",
   "props": 13,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-mandelbrotdeepzoom",
@@ -3225,7 +3329,8 @@
   "type": "Visualization.MandelbrotDeepZoom",
   "props": 16,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-metaballs",
@@ -3237,7 +3342,8 @@
   "type": "Visualization.Metaballs",
   "props": 14,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-navierstokesfluid",
@@ -3249,7 +3355,8 @@
   "type": "Visualization.NavierStokesFluid",
   "props": 11,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-particlelife",
@@ -3261,7 +3368,8 @@
   "type": "Visualization.ParticleLife",
   "props": 15,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-physarumslimemold",
@@ -3273,7 +3381,8 @@
   "type": "Visualization.PhysarumSlimeMold",
   "props": 10,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-reactiondiffusion",
@@ -3285,7 +3394,8 @@
   "type": "Visualization.ReactionDiffusion",
   "props": 14,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-sandpilecellularautomaton",
@@ -3297,7 +3407,8 @@
   "type": "Visualization.SandpileCellularAutomaton",
   "props": 14,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-springmeshcloth",
@@ -3309,7 +3420,8 @@
   "type": "Visualization.SpringMeshCloth",
   "props": 19,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-strangeattractors",
@@ -3321,7 +3433,8 @@
   "type": "Visualization.StrangeAttractors",
   "props": 11,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "visualization-voronoiorganism",
@@ -3333,7 +3446,8 @@
   "type": "Visualization.VoronoiOrganism",
   "props": 15,
   "thumbnail": null,
-  "file": "library/generative-simulation-visuals.json"
+  "file": "library/generative-simulation-visuals.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "animation-svgpathmarquee",
@@ -3345,7 +3459,8 @@
   "type": "Animation.SvgPathMarquee",
   "props": 15,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "hero-animatedtexthero",
@@ -3357,7 +3472,8 @@
   "type": "Hero.AnimatedTextHero",
   "props": 25,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "hero-studiomonolith",
@@ -3369,7 +3485,8 @@
   "type": "Hero.StudioMonolith",
   "props": 5,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "hero-scrollmorphinghero",
@@ -3381,7 +3498,8 @@
   "type": "Hero.ScrollMorphingHero",
   "props": 14,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "hero-typographymask",
@@ -3393,7 +3511,8 @@
   "type": "Hero.TypographyMask",
   "props": 5,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-hero3dgrid",
@@ -3405,7 +3524,8 @@
   "type": "Layout.Hero3DGrid",
   "props": 12,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-heroasymmetric",
@@ -3417,7 +3537,8 @@
   "type": "Layout.HeroAsymmetric",
   "props": 17,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-herosection",
@@ -3429,7 +3550,8 @@
   "type": "Layout.HeroSection",
   "props": 12,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-infinitemarquee",
@@ -3441,7 +3563,8 @@
   "type": "Layout.InfiniteMarquee",
   "props": 13,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-heromarquee",
@@ -3453,7 +3576,8 @@
   "type": "Layout.HeroMarquee",
   "props": 13,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-heroscramble",
@@ -3465,7 +3589,8 @@
   "type": "Layout.HeroScramble",
   "props": 9,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-herotextmask",
@@ -3477,7 +3602,8 @@
   "type": "Layout.HeroTextMask",
   "props": 8,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-herotypographic",
@@ -3489,7 +3615,8 @@
   "type": "Layout.HeroTypographic",
   "props": 16,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "marketing-ctabanner",
@@ -3501,7 +3628,8 @@
   "type": "Marketing.CTABanner",
   "props": 20,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "page-abouttypographichero",
@@ -3513,7 +3641,8 @@
   "type": "Page.AboutTypographicHero",
   "props": 28,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "product-fullwidthhero",
@@ -3525,7 +3654,8 @@
   "type": "Product.FullWidthHero",
   "props": 24,
   "thumbnail": null,
-  "file": "library/heroes-ctas-banners.json"
+  "file": "library/heroes-ctas-banners.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "feed-infinitescrollpreloader",
@@ -3537,7 +3667,8 @@
   "type": "Feed.InfiniteScrollPreloader",
   "props": 24,
   "thumbnail": null,
-  "file": "library/loaders-skeletons.json"
+  "file": "library/loaders-skeletons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "loading-entrypreloader",
@@ -3549,7 +3680,8 @@
   "type": "Loading.EntryPreloader",
   "props": 15,
   "thumbnail": null,
-  "file": "library/loaders-skeletons.json"
+  "file": "library/loaders-skeletons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "loading-skeletoncards",
@@ -3561,7 +3693,8 @@
   "type": "Loading.SkeletonCards",
   "props": 14,
   "thumbnail": null,
-  "file": "library/loaders-skeletons.json"
+  "file": "library/loaders-skeletons.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "effects-mousefollowingimagereveal",
@@ -3573,7 +3706,8 @@
   "type": "Effects.MouseFollowingImageReveal",
   "props": 13,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "image-magnifier",
@@ -3585,7 +3719,8 @@
   "type": "Image.Magnifier",
   "props": 6,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "media-chromaticcanvas",
@@ -3597,7 +3732,8 @@
   "type": "Media.ChromaticCanvas",
   "props": 4,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "media-imagemagnifier",
@@ -3609,7 +3745,8 @@
   "type": "Media.ImageMagnifier",
   "props": 14,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "media-imagerevealclippath",
@@ -3621,7 +3758,8 @@
   "type": "Media.ImageRevealClipPath",
   "props": 8,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "media-videoplayercustomcontrols",
@@ -3633,7 +3771,8 @@
   "type": "Media.VideoPlayerCustomControls",
   "props": 9,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "media-videoplayer",
@@ -3645,7 +3784,8 @@
   "type": "Media.VideoPlayer",
   "props": 21,
   "thumbnail": null,
-  "file": "library/media-video.json"
+  "file": "library/media-video.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-liquidmenubutton",
@@ -4041,7 +4181,8 @@
   "type": "Feedback.Toast",
   "props": 16,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "feedback-toastsystem",
@@ -4053,7 +4194,8 @@
   "type": "Feedback.ToastSystem",
   "props": 14,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "modal-elasticmodalsystem",
@@ -4065,7 +4207,8 @@
   "type": "Modal.ElasticModalSystem",
   "props": 8,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "modal-dialogsystem",
@@ -4077,7 +4220,8 @@
   "type": "Modal.DialogSystem",
   "props": 24,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "notification-toastsystem",
@@ -4089,7 +4233,8 @@
   "type": "Notification.ToastSystem",
   "props": 26,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "overlay-glassmorphismmodal",
@@ -4101,7 +4246,8 @@
   "type": "Overlay.GlassmorphismModal",
   "props": 17,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "overlay-modal",
@@ -4113,7 +4259,8 @@
   "type": "Overlay.Modal",
   "props": 22,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "overlay-toastnotifications",
@@ -4125,7 +4272,8 @@
   "type": "Overlay.ToastNotifications",
   "props": 14,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "overlay-tooltip",
@@ -4137,7 +4285,8 @@
   "type": "Overlay.Tooltip",
   "props": 17,
   "thumbnail": null,
-  "file": "library/overlays-modals-notifications.json"
+  "file": "library/overlays-modals-notifications.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "card-portfolioproject",
@@ -4689,7 +4838,8 @@
   "type": "Animation.RollingTextReplica",
   "props": 12,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "content-staggeredreveal",
@@ -4701,7 +4851,8 @@
   "type": "Content.StaggeredReveal",
   "props": 23,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "experience-parallaxdepth",
@@ -4713,7 +4864,8 @@
   "type": "Experience.ParallaxDepth",
   "props": 21,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-parallaxscene",
@@ -4725,7 +4877,8 @@
   "type": "Interactive.ParallaxScene",
   "props": 10,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "interactive-scrollnarrativeexperience",
@@ -4737,7 +4890,8 @@
   "type": "Interactive.ScrollNarrativeExperience",
   "props": 26,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "layout-staggeredgrid",
@@ -4749,7 +4903,8 @@
   "type": "Layout.StaggeredGrid",
   "props": 11,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "text-explosivereveal",
@@ -4761,7 +4916,8 @@
   "type": "Text.ExplosiveReveal",
   "props": 21,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "transitions-curtainreveal",
@@ -4773,7 +4929,8 @@
   "type": "Transitions.CurtainReveal",
   "props": 3,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "transitions-slidefromright",
@@ -4785,7 +4942,8 @@
   "type": "Transitions.SlideFromRight",
   "props": 3,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "transitions-smoothfade",
@@ -4797,7 +4955,8 @@
   "type": "Transitions.SmoothFade",
   "props": 3,
   "thumbnail": null,
-  "file": "library/scroll-motion-experiences.json"
+  "file": "library/scroll-motion-experiences.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "social-instagramgrid",
@@ -4809,7 +4968,8 @@
   "type": "Social.InstagramGrid",
   "props": 23,
   "thumbnail": null,
-  "file": "library/social-proof-feeds.json"
+  "file": "library/social-proof-feeds.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "social-reviewrail",
@@ -4821,7 +4981,8 @@
   "type": "Social.ReviewRail",
   "props": 19,
   "thumbnail": null,
-  "file": "library/social-proof-feeds.json"
+  "file": "library/social-proof-feeds.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "social-storyviewer",
@@ -4833,7 +4994,8 @@
   "type": "Social.StoryViewer",
   "props": 14,
   "thumbnail": null,
-  "file": "library/social-proof-feeds.json"
+  "file": "library/social-proof-feeds.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "pages-abouttimeline",
@@ -4845,7 +5007,8 @@
   "type": "Pages.AboutTimeline",
   "props": 9,
   "thumbnail": null,
-  "file": "library/timelines.json"
+  "file": "library/timelines.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "timeline-animatedtimeline",
@@ -4857,7 +5020,8 @@
   "type": "Timeline.AnimatedTimeline",
   "props": 23,
   "thumbnail": null,
-  "file": "library/timelines.json"
+  "file": "library/timelines.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "timeline-interactivejourney",
@@ -4869,7 +5033,8 @@
   "type": "Timeline.InteractiveJourney",
   "props": 28,
   "thumbnail": null,
-  "file": "library/timelines.json"
+  "file": "library/timelines.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "timeline-radialtimeline",
@@ -4881,7 +5046,8 @@
   "type": "Timeline.RadialTimeline",
   "props": 11,
   "thumbnail": null,
-  "file": "library/timelines.json"
+  "file": "library/timelines.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "timeline-scrolltimeline",
@@ -4893,7 +5059,8 @@
   "type": "Timeline.ScrollTimeline",
   "props": 7,
   "thumbnail": null,
-  "file": "library/timelines.json"
+  "file": "library/timelines.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "timeline-vertical",
@@ -4905,7 +5072,8 @@
   "type": "Timeline.Vertical",
   "props": 11,
   "thumbnail": null,
-  "file": "library/timelines.json"
+  "file": "library/timelines.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "3d-refractivetextcrystal",
@@ -4917,7 +5085,8 @@
   "type": "3D.RefractiveTextCrystal",
   "props": 18,
   "thumbnail": null,
-  "file": "library/typography-text-effects.json"
+  "file": "library/typography-text-effects.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "3d-futuristictextpresets",
@@ -4929,7 +5098,8 @@
   "type": "3D.FuturisticTextPresets",
   "props": 23,
   "thumbnail": null,
-  "file": "library/typography-text-effects.json"
+  "file": "library/typography-text-effects.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "3d-holographictextparticles",
@@ -4941,7 +5111,8 @@
   "type": "3D.HolographicTextParticles",
   "props": 17,
   "thumbnail": null,
-  "file": "library/typography-text-effects.json"
+  "file": "library/typography-text-effects.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "animation-kinetictypography",
@@ -5265,7 +5436,8 @@
   "type": "Typography.MorphingHeadline",
   "props": 19,
   "thumbnail": null,
-  "file": "library/typography-text-effects.json"
+  "file": "library/typography-text-effects.json",
+  "updated": "2026-11-29"
  },
  {
   "id": "typography-morsecode",
@@ -6246,7 +6418,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Heroes",
-  "wave": 2
+  "wave": 2,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-pinnedhorizontalgallery",
@@ -6501,7 +6674,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Sections",
-  "wave": 2
+  "wave": 2,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-section-processsteps",
@@ -6516,7 +6690,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Sections",
-  "wave": 2
+  "wave": 2,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-interaction-magneticcta",
@@ -6561,7 +6736,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Interactions",
-  "wave": 2
+  "wave": 2,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-interaction-pricingtoggle",
@@ -6576,7 +6752,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Interactions",
-  "wave": 2
+  "wave": 2,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-type-letterrolllist",
@@ -6636,7 +6813,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-chronograph",
@@ -6681,7 +6859,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-filmstrip",
@@ -6696,7 +6875,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-horizontalpanorama",
@@ -6726,7 +6906,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-orbitaltime",
@@ -6741,7 +6922,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-paperfold",
@@ -6756,7 +6938,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-scrub-typetunnel",
@@ -6771,7 +6954,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Scrub",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-compose-blueprint",
@@ -6786,7 +6970,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Compositions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-compose-constellation",
@@ -6801,7 +6986,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Compositions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-compose-datastory",
@@ -6816,7 +7002,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Compositions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-compose-masthead",
@@ -6831,7 +7018,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Compositions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-compose-swissposter",
@@ -6846,7 +7034,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Scroll Compositions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-gallery-carddeck",
@@ -6861,7 +7050,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Galleries",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-gallery-contactsheet",
@@ -6876,7 +7066,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Galleries",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-gallery-helix",
@@ -6891,7 +7082,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Galleries",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-gallery-lighttable",
@@ -6906,7 +7098,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Galleries",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-gallery-museumwall",
@@ -6936,7 +7129,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Galleries",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-accordion-bookspines",
@@ -6951,7 +7145,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Accordions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-accordion-foldingmap",
@@ -6966,7 +7161,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Accordions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-accordion-indexcards",
@@ -6981,7 +7177,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Accordions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-accordion-numberedledger",
@@ -6996,7 +7193,8 @@
   "file": "library/new-collection.json",
   "isNew": true,
   "collection": "Accordions",
-  "wave": 1
+  "wave": 1,
+  "updated": "2026-11-29"
  },
  {
   "id": "new-type-gravityletters",
